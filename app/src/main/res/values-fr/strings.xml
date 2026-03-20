@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">DemoPratique2</string>
+    <string name="texto1">Bienvenue dans mon application</string>
+    <string name="texto2">C\'est ma pratique dans Android Studio</string>
+    <string name="descripcion_imagen">Illustration de l\'en-tête</string>
+    <string name="titulo_app">Développement d\'applications pour appareils mobiles</string>
+    <string name="mis_proyectos">Mes Projets</string>
+    <string name="sistemas_operativos">Systèmes d\'exploitation</string>
+    <string name="autor_nombre">Kevin Emmanuel Ruvalcaba Ruvalcaba</string>
+
+    <string name="semestre1">Semestre 1: Introduction à la programmation</string>
+    <string name="semestre2">Semestre 2: Programmation orientée objet</string>
+    <string name="semestre3">Semestre 3: Conception de l\'interface utilisateur</string>
+    <string name="semestre4">Semestre 4: Développement d\'applications mobiles</string>
+    <string name="semestre5">Semestre 5: Systèmes de bases de données</string>
+    <string name="semestre6">Semestre 6: Développement d\'applications Web</string>
+    <string name="semestre7">Semestre 7: Développement de logiciels en nuage</string>
+</resources>

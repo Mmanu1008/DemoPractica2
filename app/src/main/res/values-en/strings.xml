@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">DemoPractice2</string>
+    <string name="texto1">Welcome to my application</string>
+    <string name="texto2">This is my practice in Android Studio</string>
+    <string name="descripcion_imagen">Header Illustration</string>
+    <string name="titulo_app">Mobile Device Application Development</string>
+    <string name="mis_proyectos">My Projects</string>
+    <string name="sistemas_operativos">Operating Systems</string>
+    <string name="autor_nombre">Kevin Emmanuel Ruvalcaba Ruvalcaba</string>
+    
+    <string name="semestre1">Semester 1: Introduction to Programming</string>
+    <string name="semestre2">Semester 2: Object-Oriented Programming</string>
+    <string name="semestre3">Semester 3: User Interface Design</string>
+    <string name="semestre4">Semester 4: Mobile Application Development</string>
+    <string name="semestre5">Semester 5: Database Systems</string>
+    <string name="semestre6">Semester 6: Web Application Development</string>
+    <string name="semestre7">Semester 7: Cloud Software Development</string>
+</resources>
